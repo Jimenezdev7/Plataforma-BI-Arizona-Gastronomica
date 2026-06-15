@@ -1,4 +1,4 @@
-Caso de estudio: Plataforma de Business Intelligence para Grupo Arizona Gastronómica
+#Plataforma de Business Intelligence para Grupo Arizona Gastronómica
 
 Contexto
 
